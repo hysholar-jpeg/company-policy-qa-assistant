@@ -129,7 +129,7 @@ service returns 500. A failure is never shown as a refusal.
 
 ## Results
 
-Run `2026-12-10T14:03:15Z`. A script gives a first grade by simple rules, then I read all 15 answers against the policies.. I marked questions 5 and 11 as partially correct. All 26 quotes were found word for
+Run `2026-12-10T14:03:15Z`. A script gives a first grade by simple rules, then I read all 15 answers against the policies. I marked questions 5 and 11 as partially correct. All 26 quotes were found word for
 word in the policy files. The slowest request took 7.1 seconds.
 
 - Correct answers: 10
