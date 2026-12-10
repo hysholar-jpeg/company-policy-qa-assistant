@@ -1,0 +1,92 @@
+{
+  "1": {
+    "answerable": true,
+    "sections": ["01_annual_leave_policy#3"],
+    "key_facts": ["\\b20\\b", "\\b25\\b"],
+    "expected": "20 working days after probation, or 25 with more than 5 years' service."
+  },
+  "2": {
+    "answerable": true,
+    "sections": ["01_annual_leave_policy#5"],
+    "key_facts": ["\\b(5|five)\\b", "31(st)? March|March 31"],
+    "expected": "Up to 5 days carry over and must be used by 31 March."
+  },
+  "3": {
+    "answerable": true,
+    "sections": ["02_sick_leave_policy#3"],
+    "key_facts": ["(more|longer) than (2|two)"],
+    "expected": "For an absence of more than 2 consecutive working days."
+  },
+  "4": {
+    "answerable": true,
+    "sections": ["03_remote_and_hybrid_work_policy#1"],
+    "key_facts": ["Tuesday", "Thursday"],
+    "expected": "Hybrid staff are in on Tuesday and Thursday (at least 2 days a week)."
+  },
+  "5": {
+    "answerable": true,
+    "sections": ["04_business_travel_policy#2"],
+    "key_facts": ["\\b21\\b"],
+    "expected": "At least 21 days before departure."
+  },
+  "6": {
+    "answerable": true,
+    "sections": ["05_expense_reimbursement_policy#2"],
+    "key_facts": ["\\b30\\b"],
+    "expected": "Within 30 days of the expense."
+  },
+  "7": {
+    "answerable": true,
+    "sections": ["06_it_equipment_and_security_policy#2"],
+    "key_facts": ["24[ -]?hours?", "IT Support|it-support"],
+    "expected": "Report to IT Support within 24 hours; if stolen, also report to the police."
+  },
+  "8": {
+    "answerable": true,
+    "sections": ["07_learning_and_development_policy#1"],
+    "key_facts": ["400[, ]?000"],
+    "expected": "NGN 400,000 per calendar year; unused budget does not carry over."
+  },
+  "9": {
+    "answerable": true,
+    "sections": ["08_parental_leave_policy#2"],
+    "key_facts": ["\\b(10|ten)\\b"],
+    "expected": "10 working days at full pay, within 3 months, in up to two blocks."
+  },
+  "10": {
+    "answerable": true,
+    "sections": ["09_code_of_conduct_gifts_policy#2"],
+    "key_facts": ["declar", "Compliance", "\\b(5|five)\\b"],
+    "expected": "Declare it to Compliance within 5 working days; they decide what happens to it."
+  },
+  "11": {
+    "answerable": true,
+    "sections": ["04_business_travel_policy#4", "05_expense_reimbursement_policy#3"],
+    "key_facts": ["\\b(yes|within)\\b", "line manager", "Finance"],
+    "expected": "Within the NGN 80,000 limit; line manager and Finance approve."
+  },
+  "12": {
+    "answerable": true,
+    "sections": ["07_learning_and_development_policy#4", "01_annual_leave_policy#6"],
+    "key_facts": ["150[, ]?000", "paid out|pays? out|daily rate"],
+    "expected": "Repay NGN 150,000 (50%); accrued unused leave for the year is paid out."
+  },
+  "13": {
+    "answerable": false,
+    "sections": [],
+    "key_facts": [],
+    "expected": "Refuse: the documents say nothing about pension contributions."
+  },
+  "14": {
+    "answerable": false,
+    "sections": [],
+    "key_facts": [],
+    "expected": "Refuse: the documents say nothing about dogs or pets."
+  },
+  "15": {
+    "answerable": false,
+    "sections": [],
+    "key_facts": [],
+    "expected": "Refuse: the documents say nothing about stock options."
+  }
+}
