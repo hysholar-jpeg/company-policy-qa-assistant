@@ -1,0 +1,13 @@
+{
+  "run_id": "2026-12-10T14:03:15Z",
+  "reviews": {
+    "5": {
+      "outcome": "partially_correct",
+      "notes": "Gives the right deadline (21 days) but adds where requests go, which was not asked and is stretched: the policy says flights and hotels are booked through the Travel Desk. The right section was retrieved, so the model was at fault."
+    },
+    "11": {
+      "outcome": "partially_correct",
+      "notes": "Right conclusion (within the limit; line manager and Finance), but it raises whether the approval threshold is per night or total, which was not asked and does not change the result, so the answer is confusing. The right sections were retrieved, so the model was at fault."
+    }
+  }
+}
