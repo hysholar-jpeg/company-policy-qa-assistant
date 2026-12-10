@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+anthropic
+fastembed
+numpy
+python-dotenv
+pytest
+httpx
