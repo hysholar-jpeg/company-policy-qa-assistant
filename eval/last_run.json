@@ -1,5 +1,5 @@
 {
-  "run_id": "2026-12-10T13:49:08Z",
+  "run_id": "2026-12-10T14:03:15Z",
   "records": [
     {
       "id": "1",
@@ -8,7 +8,7 @@
       "response": {
         "question": "How many days of annual leave do I get after my probation ends?",
         "answered": true,
-        "answer": "Full-time employees get 20 working days of paid annual leave per calendar year after completing probation. If you have more than 5 years of continuous service, you get 25 working days. Part-time employees get leave in proportion to their contracted hours. Public holidays are in addition to annual leave. Probation is the first 3 months of employment.",
+        "answer": "Full-time employees get 20 working days of paid annual leave per calendar year after completing probation. If you have more than 5 years of continuous service, you get 25 working days. Part-time employees get leave in proportion to their contracted hours. Public holidays are extra.",
         "citations": [
           {
             "doc_id": "01_annual_leave_policy",
@@ -29,11 +29,6 @@
             "doc_id": "01_annual_leave_policy",
             "section": "3",
             "quote": "Public holidays are in addition to annual leave."
-          },
-          {
-            "doc_id": "01_annual_leave_policy",
-            "section": "2",
-            "quote": "All permanent employees are entitled to annual leave. Employees on probation (the first **3 months** of employment) earn leave but may only take it with written approval from their line manager."
           }
         ]
       },
@@ -46,7 +41,7 @@
       "response": {
         "question": "How many unused leave days can I carry over into next year, and when do I have to use them?",
         "answered": true,
-        "answer": "You can carry over up to 5 unused annual leave days into the next calendar year. You must use them by 31 March, and any carried-over days not used by then are lost. Days above the 5-day limit are lost at the end of the year, unless the Head of People approves an exception in writing. (Separately, unused sick days cannot be carried over.)",
+        "answer": "You can carry over up to 5 unused annual leave days into the next calendar year. You must use them by 31 March, or they are lost. Days above the 5-day limit are lost at year end unless the Head of People approves an exception in writing.",
         "citations": [
           {
             "doc_id": "01_annual_leave_policy",
@@ -62,11 +57,6 @@
             "doc_id": "01_annual_leave_policy",
             "section": "5",
             "quote": "Days above the 5-day limit are lost at the end of the year unless the Head of People approves an exception in writing."
-          },
-          {
-            "doc_id": "02_sick_leave_policy",
-            "section": "1",
-            "quote": "Employees receive up to **10 paid sick days** per calendar year. Unused sick days cannot be carried over or paid out."
           }
         ]
       },
@@ -88,7 +78,7 @@
           }
         ]
       },
-      "seconds": 2.6
+      "seconds": 2.4
     },
     {
       "id": "4",
@@ -97,7 +87,7 @@
       "response": {
         "question": "Which days am I expected to be in the office?",
         "answered": true,
-        "answer": "If you are in a hybrid role, you work from the Lagos office at least 2 days per week. Tuesday and Thursday are anchor days, so all hybrid staff are expected in the office on those days. You may work the other days from home if your line manager agrees. The excerpts don't say what applies to non-hybrid roles.",
+        "answer": "If you are in a hybrid role, you are expected in the Lagos office on Tuesday and Thursday (the anchor days). You must be in the office at least 2 days per week. You may work other days from home if your line manager agrees.",
         "citations": [
           {
             "doc_id": "03_remote_and_hybrid_work_policy",
@@ -125,7 +115,7 @@
       "response": {
         "question": "How far in advance do I need to request an international trip?",
         "answered": true,
-        "answer": "International travel must be requested at least 21 days before departure. Requests are made through the Travel Desk. Late requests may be refused or may need Director approval.",
+        "answer": "International travel must be requested at least 21 days before departure. Late requests may be refused or may need Director approval. Requests go through the Travel Desk.",
         "citations": [
           {
             "doc_id": "04_business_travel_policy",
@@ -135,16 +125,16 @@
           {
             "doc_id": "04_business_travel_policy",
             "section": "2",
-            "quote": "All flights and hotels are booked through the Travel Desk (travel@kestrelnova.example)."
+            "quote": "Late requests may be refused or may need Director approval."
           },
           {
             "doc_id": "04_business_travel_policy",
             "section": "2",
-            "quote": "Late requests may be refused or may need Director approval."
+            "quote": "All flights and hotels are booked through the Travel Desk (travel@kestrelnova.example)."
           }
         ]
       },
-      "seconds": 2.9
+      "seconds": 2.8
     },
     {
       "id": "6",
@@ -153,7 +143,7 @@
       "response": {
         "question": "What is the deadline for submitting an expense claim?",
         "answered": true,
-        "answer": "Expense claims must be submitted in the Spendly expense tool within 30 days of the expense. Each item needs a receipt. Items without a receipt are only paid if the amount is below NGN 5,000 and a short explanation is given. Timing within the month also affects payment: approved claims submitted before the 20th are paid with that month's payroll, and claims submitted on or after the 20th are paid in the following month's payroll.",
+        "answer": "Submit expense claims in the Spendly expense tool within 30 days of the expense. Each item needs a receipt. Items without one are only paid if the amount is below NGN 5,000 and a short explanation is given.",
         "citations": [
           {
             "doc_id": "05_expense_reimbursement_policy",
@@ -164,15 +154,10 @@
             "doc_id": "05_expense_reimbursement_policy",
             "section": "2",
             "quote": "Each item must include a receipt. Items without a receipt are only paid if the amount is below NGN 5,000 and a short explanation is given."
-          },
-          {
-            "doc_id": "05_expense_reimbursement_policy",
-            "section": "4",
-            "quote": "Approved claims submitted **before the 20th** of the month are paid with that month's payroll. Claims submitted on or after the 20th are paid in the following month's payroll."
           }
         ]
       },
-      "seconds": 3.2
+      "seconds": 2.9
     },
     {
       "id": "7",
@@ -181,21 +166,16 @@
       "response": {
         "question": "I lost my work laptop. What should I do?",
         "answered": true,
-        "answer": "Report the lost laptop to IT Support (it-support@kestrelnova.example) within 24 hours. IT will remotely lock and wipe the device. The police report requirement applies only to theft. If the laptop was stolen rather than just lost, you must also report it to the police and share the report reference with IT. The excerpts also say that company equipment remains company property.",
+        "answer": "Report the lost laptop to IT Support (it-support@kestrelnova.example) within 24 hours. IT will remotely lock and wipe the device. The policy documents only require a police report if the device was stolen. In that case, also report it to the police and share the report reference with IT.",
         "citations": [
           {
             "doc_id": "06_it_equipment_and_security_policy",
             "section": "2",
             "quote": "Report a lost or stolen device to IT Support (it-support@kestrelnova.example) **within 24 hours**. IT will remotely lock and wipe the device. Theft must also be reported to the police, and the report reference shared with IT."
-          },
-          {
-            "doc_id": "06_it_equipment_and_security_policy",
-            "section": "1",
-            "quote": "Company equipment remains company property and must be returned when employment ends."
           }
         ]
       },
-      "seconds": 3.1
+      "seconds": 2.8
     },
     {
       "id": "8",
@@ -213,7 +193,7 @@
           }
         ]
       },
-      "seconds": 2.7
+      "seconds": 2.2
     },
     {
       "id": "9",
@@ -222,26 +202,16 @@
       "response": {
         "question": "How much paternity leave do I get?",
         "answered": true,
-        "answer": "Fathers and partners get 10 working days of paternity leave at full pay. It must be taken within 3 months of the child's birth or adoption, and you can take it in up to two blocks. If you are the secondary carer of an adopted child, you get the same leave as paternity leave. The excerpts also say to tell People & Culture at least 8 weeks before the planned start of leave where possible.",
+        "answer": "Fathers and partners get 10 working days of paternity leave at full pay. It must be taken within 3 months of the child's birth or adoption, and you can split it into up to two blocks.",
         "citations": [
           {
             "doc_id": "08_parental_leave_policy",
             "section": "2",
             "quote": "Fathers and partners receive **10 working days** of paternity leave at full pay. It must be taken within **3 months** of the child's birth or adoption and may be taken in up to two blocks."
-          },
-          {
-            "doc_id": "08_parental_leave_policy",
-            "section": "3",
-            "quote": "The primary carer of an adopted child receives the same leave as maternity leave (16 weeks at full pay). The secondary carer receives the same leave as paternity leave."
-          },
-          {
-            "doc_id": "08_parental_leave_policy",
-            "section": "4",
-            "quote": "Employees should inform People & Culture at least 8 weeks before the planned start of leave where possible."
           }
         ]
       },
-      "seconds": 6.2
+      "seconds": 2.1
     },
     {
       "id": "10",
@@ -250,13 +220,8 @@
       "response": {
         "question": "A supplier sent me a gift worth NGN 25,000. Can I keep it?",
         "answered": true,
-        "answer": "You can't just keep it on your own authority. NGN 25,000 is above the NGN 15,000 limit for gifts you can accept without declaration. You must declare it to Compliance (compliance@kestrelnova.example) within 5 working days. Compliance then decides whether you may keep it, or whether it must be returned or donated. The exception is cash, vouchers or gift cards, which must never be accepted whatever the value. If the gift is one of those, it can't be accepted at all.",
+        "answer": "Not automatically. Because the gift is worth more than NGN 15,000, you must declare it to Compliance (compliance@kestrelnova.example) within 5 working days. Compliance then decides whether you may keep it, or must return or donate it. If the gift is cash, a voucher or a gift card, you must never accept it, whatever the value.",
         "citations": [
-          {
-            "doc_id": "09_code_of_conduct_gifts_policy",
-            "section": "2",
-            "quote": "Gifts with a value of up to **NGN 15,000** may be accepted without declaration."
-          },
           {
             "doc_id": "09_code_of_conduct_gifts_policy",
             "section": "2",
@@ -269,7 +234,7 @@
           }
         ]
       },
-      "seconds": 3.9
+      "seconds": 3.3
     },
     {
       "id": "11",
@@ -278,7 +243,7 @@
       "response": {
         "question": "I stayed in a hotel costing NGN 70,000 per night on a domestic work trip. Is that within the limit, and who needs to approve my claim?",
         "answered": true,
-        "answer": "Yes. The domestic hotel limit is NGN 80,000 per night, so NGN 70,000 per night is within it. For approval, items up to NGN 50,000 need only line manager approval. Items above NGN 50,000 need line manager and Finance approval. The excerpts don't say whether the approval threshold applies per night or to the total hotel bill. If your claim item is NGN 70,000 or more (one night or the whole stay), it is above NGN 50,000, so it needs both your line manager and Finance.",
+        "answer": "Yes. The domestic hotel limit is NGN 80,000 per night, so NGN 70,000 per night is within it. For approval, items up to NGN 50,000 need line manager approval, and items above NGN 50,000 need line manager and Finance approval. The policy documents don't say whether the 50,000 threshold applies per night or to the total hotel bill. If the item you claim is above NGN 50,000, you need both the line manager and Finance. NGN 70,000 for one night is above that, so both would be needed.",
         "citations": [
           {
             "doc_id": "04_business_travel_policy",
@@ -297,7 +262,7 @@
           }
         ]
       },
-      "seconds": 3.2
+      "seconds": 7.1
     },
     {
       "id": "12",
@@ -306,7 +271,7 @@
       "response": {
         "question": "The company paid NGN 300,000 for my certification. If I resign 8 months after finishing it, what do I owe, and what happens to my unused annual leave?",
         "answered": true,
-        "answer": "Certification repayment: Your certification cost NGN 300,000, which is more than NGN 200,000, and you would resign within 12 months of completing it (8 months). So you must repay 50% of the cost, which is NGN 150,000. This is deducted from your final salary where possible. Unused annual leave: any accrued but unused annual leave for the current year is paid out at your basic daily rate in your final salary. If you have taken more leave than you have accrued, the excess is deducted from your final salary. The excerpts do not say how the repayment and the leave payout are netted against each other beyond both being handled in the final salary.",
+        "answer": "Certification: the cost (NGN 300,000) is above NGN 200,000 and you would resign within 12 months of completing it, so you must repay 50%, which is NGN 150,000. It is deducted from your final salary where possible. Unused leave: any accrued but unused annual leave for the current year is paid out at your basic daily rate in the final salary. If you have taken more leave than you accrued, the excess is deducted from the final salary.",
         "citations": [
           {
             "doc_id": "07_learning_and_development_policy",
@@ -320,7 +285,7 @@
           }
         ]
       },
-      "seconds": 3.7
+      "seconds": 3.0
     },
     {
       "id": "13",
@@ -332,7 +297,7 @@
         "answer": "The policy documents do not contain information about this.",
         "citations": []
       },
-      "seconds": 2.1
+      "seconds": 3.0
     },
     {
       "id": "14",
@@ -356,7 +321,7 @@
         "answer": "The policy documents do not contain information about this.",
         "citations": []
       },
-      "seconds": 1.9
+      "seconds": 2.2
     }
   ]
 }
