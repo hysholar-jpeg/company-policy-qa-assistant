@@ -1,12 +1,12 @@
 # Company Policy Q&A Assistant
 
-Answers employee questions about the policies of Kestrel Nova Ltd (a fictional company).
+Answers employee questions about the policies of Kestrel Nova Ltd.
 It uses only the documents in `policies/`, quotes the lines it relied on, and says so
 when the documents do not contain the answer.
 
 ## Setup
 
-You need Python 3.12 (tested with 3.12.10 on Windows 11), Git, an Anthropic API key
+You need Python 3.12, Git, an Anthropic API key
 and an internet connection.
 
 Windows (PowerShell):
@@ -129,7 +129,7 @@ service returns 500. A failure is never shown as a refusal.
 
 ## Results
 
-Run `2026-12-10T14:03:15Z`. A script gives a first grade by simple rules, then I read all 15 answers against the policies. I marked questions 5 and 11 as partially correct. All 26 quotes were found word for
+A script gives a first grade by simple rules, then I read all 15 answers against the policies. I marked questions 5 and 11 as partially correct. All 26 quotes were found word for
 word in the policy files. The slowest request took 7.1 seconds.
 
 - Correct answers: 10
